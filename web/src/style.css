@@ -1,0 +1,62 @@
+body{
+
+    margin:0;
+
+    background:#222;
+
+    color:white;
+
+    font-family:
+    Arial;
+
+}
+
+
+
+.container{
+
+    width:600px;
+
+    margin:50px auto;
+
+}
+
+
+
+input{
+
+    display:block;
+
+    width:300px;
+
+    padding:8px;
+
+    margin:10px 0;
+
+}
+
+
+
+button{
+
+    padding:10px 20px;
+
+    margin:5px;
+
+}
+
+
+
+.log{
+
+    height:300px;
+
+    overflow:auto;
+
+    background:#000;
+
+    border:1px solid #555;
+
+    padding:10px;
+
+}
